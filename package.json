@@ -8,14 +8,13 @@
   "scripts": {
     "start": "parcel --open",
     "build": "parcel build --public-url /pages/iiif3d/x_ite/view/  --dist-dir public  --no-scope-hoist --no-source-maps --no-cache",
-    "postbuild" : "git show -s > public/commit.txt",
-
+    "postbuild": "git show -s > public/commit.txt",
     "clean": "rimraf --verbose dist .parcel-cache"
   },
   "dependencies": {
-    "@kshell/manifest-viewer" : "file:./packages/manifest_viewer",
+    "@kshell/iiif-x3d-transforms": "file:./packages/x3d_transforms",
+    "@kshell/manifest-viewer": "file:./packages/manifest_viewer",
     "@kshell/manifesto-prezi4": "file:./packages/manifesto-prezi4",
-    "@kshell/iiif-x3d-transforms"      : "file:./packages/x3d_transforms",
     "threejs-math": "^0.147.0",
     "x_ite": "12.1.8"
   },
