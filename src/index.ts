@@ -1,7 +1,7 @@
 import {fetch_manifest_json, initialize_x_ite_viewer} from "@kshell/manifest-viewer";
 import * as manifesto  from "@kshell/manifesto-prezi4" ;
 
-
+declare const X3D;
 
 /*
     handle_manifest_json is called when an object has
