@@ -22,7 +22,7 @@ const FALLBACK_MANIFEST_URL= "https://raw.githubusercontent.com/IIIF/3d/main/man
 async function load_manifest(){
     const data = await ( async () => {
         try{
-            return await fetch_manifest_json(window.location, FALLBACK_MANIFEST_URL);
+            return await fetch_manifest_json(window.location.href, FALLBACK_MANIFEST_URL);
         }  catch (error){
             const message = ( (e) => {
                 if (e instanceof Error ) return e.message;
