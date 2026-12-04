@@ -35,7 +35,7 @@ async function load_manifest(){
     })();
     
     if (data != null){
-        const manifest = manifesto.buildManifest(data, {});
+        const manifest = manifesto.buildManifest(data);
         document.dispatchEvent( new CustomEvent("new_manifest", { "detail" : {"manifest" : manifest }}) );
     } else {
         console.error(`load_manifest: no url provided to load`);
